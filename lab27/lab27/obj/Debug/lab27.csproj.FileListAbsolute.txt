@@ -1,0 +1,9 @@
+C:\Users\yurak\source\repos\lab27\lab27\obj\Debug\lab27.csproj.AssemblyReference.cache
+C:\Users\yurak\source\repos\lab27\lab27\obj\Debug\lab27.Properties.Resources.resources
+C:\Users\yurak\source\repos\lab27\lab27\obj\Debug\lab27.csproj.GenerateResource.cache
+C:\Users\yurak\source\repos\lab27\lab27\obj\Debug\lab27.csproj.CoreCompileInputs.cache
+C:\Users\yurak\source\repos\lab27\lab27\bin\Debug\lab27.exe.config
+C:\Users\yurak\source\repos\lab27\lab27\bin\Debug\lab27.exe
+C:\Users\yurak\source\repos\lab27\lab27\bin\Debug\lab27.pdb
+C:\Users\yurak\source\repos\lab27\lab27\obj\Debug\lab27.exe
+C:\Users\yurak\source\repos\lab27\lab27\obj\Debug\lab27.pdb
